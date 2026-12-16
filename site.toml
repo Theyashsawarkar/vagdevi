@@ -9,3 +9,22 @@ logo = "assets/logo.svg"
 shloka = "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥"
 shloka_meaning = "Salutations, Sarasvatī, giver of boons: I begin to learn, may it always bear fruit."
 shloka_source = "Sarasvatī prayer, traditional"
+
+# the home page (scripts/build-site.py): the pitch and three ideas
+lead = "Every free book, in your pocket."
+more = "vāgdevī is a book reader for Android: every free book in reach, pages that turn like paper, and everything works offline."
+
+[[ideas]]
+title = "Every free book"
+text = "Find and download them from inside the app."
+icon = "layers"
+
+[[ideas]]
+title = "Pages like paper"
+text = "They turn the way a real page does."
+icon = "look"
+
+[[ideas]]
+title = "Works offline"
+text = "Your books and everything else, without a connection."
+icon = "bolt"

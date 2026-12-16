@@ -1,66 +1,97 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>vagdevi · A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>vagdevi: A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.</title>
 <meta name="description" content="A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
-<meta property="og:title" content="vagdevi · A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="vagdevi: A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
 <meta property="og:description" content="A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
-<meta name="theme-color" content="#11111b">
+<meta property="og:image" content="https://vagdevi.theyashsawarkar.dev/assets/tour/poster.webp">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
-<style>:root{--accent:#fab387;--glow:#fab38733}</style>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/tiro-vayu.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* the page waits, hidden, for its fonts (home.js then adds "ready"); if that never comes, show it anyway */
+document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("ready")},2500)</script>
+<link rel="stylesheet" href="assets/home.css">
+<script src="assets/home.js" defer></script>
 </head>
-<body>
-<header class="top"><div class="in">
-<a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>vagdevi <small>वाग्देवी</small></span></a>
-<nav><a href="index.html" class="on">Overview</a><a href="changelog.html" class="">Changelog</a><a href="adr/index.html" class=" hide">Decisions</a><a class="gh" href="https://github.com/Theyashsawarkar/vagdevi">GitHub ↗</a></nav></div></header>
-<section class="hero"><div class="in"><div>
-<div class="eyebrow">book reader for Android</div>
-<h1>vagdevi</h1>
-<div class="sa">वाग्देवी <span>· “goddess of the word”</span></div>
-<p class="lead">A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.</p>
-<figure class="shloka"><p lang="sa">सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।<br>विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥</p><figcaption>Salutations, Sarasvatī, giver of boons: I begin to learn, may it always bear fruit. <cite>Sarasvatī prayer, traditional</cite></figcaption></figure>
-<div class="cta"><a class="btn primary" href="#install">Install</a><a class="btn" href="https://github.com/Theyashsawarkar/vagdevi">GitHub ↗</a>
-<a class="btn" href="changelog.html">What's new in v0.1.0</a></div>
-<div class="meta"><span><b>v0.1.0</b> latest</span><span><b>1</b> releases</span><span><b>0</b> decisions recorded</span><span><b>MIT</b> license</span></div>
-</div><img class="logo" src="assets/logo.svg" alt="vagdevi logo"></div></section>
-<div class="wrap"><aside class="toc"><b>On this page</b><a class="l2" href="#install">Install</a><a class="l2" href="#what-it-does">What it does</a><a class="l2" href="#when-something-goes-wrong">When something goes wrong</a><a class="l2" href="#building-it">Building it</a><a class="l2" href="#credits-and-licence">Credits and licence</a></aside><article>
-<p align="center">
-  <img alt="Discover: free books by genre, here Philosophy" src="assets/screenshots/discover.png" width="24%">
-  <img alt="Pride and Prejudice open on a paragraph with a resume mark in the margin" src="assets/screenshots/resume.png" width="24%">
-  <img alt="Pressing a word shows its meaning, with no connection" src="assets/screenshots/dictionary.png" width="24%">
-  <img alt="Contents: every chapter with its page, open at where you are" src="assets/screenshots/contents.png" width="24%">
-</p>
-<blockquote><p><em>Vāgdevī</em> (वाग्देवी) is Saraswati as the goddess of the word: speech, learning and the book she carries.</p></blockquote>
-<h2 id="install"><a class="anchor" href="#install">#</a>Install</h2>
-<p><strong><a href="https://github.com/Theyashsawarkar/vagdevi/releases/latest/download/vagdevi.apk">Download the APK</a></strong> (Android 10 or newer, about 50 MB).</p>
-<p>Open the file on your phone. Android asks once to allow installing from your browser or files app; allow it, and install. New versions install over the old one and keep your books. <a href="https://github.com/Theyashsawarkar/vagdevi/releases">All releases</a>.</p>
-<p>There's no account and nothing to sign in to. Everything you keep stays on your phone.</p>
-<h2 id="what-it-does"><a class="anchor" href="#what-it-does">#</a>What it does</h2>
-<ul><li><strong>Reads</strong> PDF, EPUB, Markdown and pictures. Open a file with the <strong>+</strong> button, or from any other app.</li><li><strong>Finds free books</strong> from <a href="https://standardebooks.org">Standard Ebooks</a>, <a href="https://www.gutenberg.org">Project Gutenberg</a> and the <a href="https://archive.org">Internet Archive</a>, by genre and language. These libraries carry books out of copyright, so recent books aren't there; open your own with <strong>+</strong>.</li><li><strong>Turns pages like paper.</strong> Tap right for next, left for back, the middle for the controls, or swipe the page with your finger. The speed is yours to set.</li><li><strong>Five kinds of page:</strong> paper, sepia, night, true black for OLED screens, and e-ink.</li><li><strong>All kinds of PDFs:</strong> scans included. They open as printed, and <strong>Reading mode</strong> turns them into text and pictures you can resize. Scans with no text inside stay as printed pages.</li><li><strong>Contents at a glance:</strong> a full index of the book that opens where you are. When a PDF doesn't list its chapters, they're found by reading its pages.</li><li><strong>A resume mark:</strong> press and hold a line, tap <em>Resume here tomorrow</em>, and the book opens on that paragraph next time. It stays on the paragraph even if you change the text size.</li><li><strong>A dictionary built in:</strong> press and hold any word, offline, about 150,000 English words (WordNet).</li><li><strong>A library that sorts itself:</strong> books go on genre shelves using their library's subjects, with favorites on top. Long-press to select several, to favorite, move or delete them, with an Undo.</li><li><strong>Downloads that cope with bad networks:</strong> a tab of their own with progress, speed and retry; pause, resume or cancel any of them; they carry on after a dropped connection or a restart, and each book is checked to be complete.</li></ul>
-<h2 id="when-something-goes-wrong"><a class="anchor" href="#when-something-goes-wrong">#</a>When something goes wrong</h2>
-<p>Settings › <strong>Share debug logs</strong> sends the app's log, kept for a week on the phone, wherever you choose. Attach it to an <a href="https://github.com/Theyashsawarkar/vagdevi/issues">issue</a>.</p>
-<h2 id="building-it"><a class="anchor" href="#building-it">#</a>Building it</h2>
-<pre class="code" data-lang="sh"><code>pnpm install
-pnpm -C apps/server build
-pnpm -C apps/mobile test
-cd apps/mobile &amp;&amp; npx expo prebuild --platform android &amp;&amp; cd android &amp;&amp; ./gradlew assembleRelease</code></pre>
-<p><code>apps/mobile</code> is the app (Expo, React Native; the reader runs pdf.js in a WebView). <code>apps/server</code> builds the bundled dictionary, and holds a laptop server the app doesn't use yet: signing in and syncing come later.</p>
-<h2 id="credits-and-licence"><a class="anchor" href="#credits-and-licence">#</a>Credits and licence</h2>
-<p>Books belong to their libraries and authors: check the rights shown on each book, which vary by country. The dictionary is <a href="https://wordnet.princeton.edu">WordNet</a>. MIT licence.</p>
-</article></div>
-<footer><div class="in"><div><h4>Desktop</h4><a href="https://vayu.theyashsawarkar.dev/" class="">vayu <span>वायु · the keyboard-driven Wayland desktop</span></a></div><div><h4>Apps</h4><a href="https://kosha.theyashsawarkar.dev/" class="">kosha <span>कोश · package manager</span></a><a href="https://nada.theyashsawarkar.dev/" class="">nada <span>नाद · music player</span></a><a href="https://drishya.theyashsawarkar.dev/" class="">drishya <span>दृश्य · video player</span></a><a href="https://darshan.theyashsawarkar.dev/" class="">darshan <span>दर्शन · document viewer</span></a><a href="https://sangam.theyashsawarkar.dev/" class="">sangam <span>संगम · pull requests in the terminal</span></a><a href="https://narada.theyashsawarkar.dev/" class="">narada <span>नारद · mail and chat in the terminal</span></a><a href="https://pattan.theyashsawarkar.dev/" class="">pattan <span>पत्तन · ports and tunnels</span></a><a href="https://nauka.theyashsawarkar.dev/" class="">nauka <span>नौका · Docker in the terminal</span></a><a href="https://vaikhari.theyashsawarkar.dev/" class="">vaikhari <span>वैखरी · posts to X and LinkedIn</span></a><a href="https://dvarapala.theyashsawarkar.dev/" class="">dvarapala <span>द्वारपाल · commands for AI agents, approved</span></a><a href="https://pramana.theyashsawarkar.dev/" class="">pramana <span>प्रमाण · password prompts</span></a><a href="https://vesha.theyashsawarkar.dev/" class="">vesha <span>वेष · Claude Code accounts</span></a><a href="https://vishvakarma.theyashsawarkar.dev/" class="">vishvakarma <span>विश्वकर्मा · skills for every AI agent</span></a><a href="https://sutradhar.theyashsawarkar.dev/" class="">sutradhar <span>सूत्रधार · browser hands for AI agents</span></a><a href="https://ekatva.theyashsawarkar.dev/" class="">ekatva <span>एकत्व · phone and laptop, linked</span></a><a href="https://vagdevi.theyashsawarkar.dev/" class="me">vagdevi <span>वाग्देवी · book reader for Android</span></a><a href="https://varna.theyashsawarkar.dev/" class="">varna <span>वर्ण · theme engine</span></a><a href="https://vinyasa.theyashsawarkar.dev/" class="">vinyasa <span>विन्यास · settings</span></a><a href="https://vyakarana.theyashsawarkar.dev/" class="">vyakarana <span>व्याकरण · key grammar</span></a></div><div><h4>Vyom</h4><a href="https://vyom.theyashsawarkar.dev/" class="">vyom <span>व्योम · panels runtime</span></a></div><div><h4>Vyom tools</h4><a href="https://dvara.theyashsawarkar.dev/" class="">dvara <span>द्वार · apps</span></a><a href="https://ganit.theyashsawarkar.dev/" class="">ganit <span>गणित · calculator</span></a><a href="https://smriti.theyashsawarkar.dev/" class="">smriti <span>स्मृति · clipboard</span></a><a href="https://bhava.theyashsawarkar.dev/" class="">bhava <span>भाव · emoji</span></a><a href="https://tarang.theyashsawarkar.dev/" class="">tarang <span>तरंग · Wi‑Fi</span></a><a href="https://setu.theyashsawarkar.dev/" class="">setu <span>सेतु · Bluetooth</span></a><a href="https://doot.theyashsawarkar.dev/" class="">doot <span>दूत · phone</span></a><a href="https://patra.theyashsawarkar.dev/" class="">patra <span>पात्र · Docker</span></a><a href="https://akashvani.theyashsawarkar.dev/" class="">akashvani <span>आकाशवाणी · notifications</span></a><a href="https://raga.theyashsawarkar.dev/" class="">raga <span>राग · YouTube</span></a><a href="https://mudra.theyashsawarkar.dev/" class="">mudra <span>मुद्रा · keybindings</span></a><a href="https://urja.theyashsawarkar.dev/" class="">urja <span>ऊर्जा · battery</span></a><a href="https://vishram.theyashsawarkar.dev/" class="">vishram <span>विश्राम · power menu</span></a><a href="https://kendra.theyashsawarkar.dev/" class="">kendra <span>केन्द्र · quick settings</span></a><a href="https://darpana.theyashsawarkar.dev/" class="">darpana <span>दर्पण · phone, mirrored</span></a></div></div>
-<div class="bottom">vagdevi is free software under the MIT license · <a href="https://github.com/Theyashsawarkar/vagdevi">source</a> · <a href="https://github.com/Theyashsawarkar/vagdevi/issues">issues</a> · <a href="changelog.html">changelog</a> · part of <a href="https://vayu.theyashsawarkar.dev/">Vayu</a></div></footer>
-<script>
-document.querySelectorAll('pre.code').forEach(p=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
-b.onclick=()=>{navigator.clipboard.writeText(p.innerText.replace(/^Copy/,'')).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1200)})};p.appendChild(b)});
-const links=[...document.querySelectorAll('.toc a')];if(links.length){const hs=links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean);
-const on=()=>{let cur=hs[0];for(const h of hs){if(h.getBoundingClientRect().top<120)cur=h}links.forEach(a=>a.classList.toggle('on',cur&&a.hash==='#'+cur.id))};
-addEventListener('scroll',on,{passive:true});on()}
-</script>
+<body id="top">
+<canvas class="breeze" aria-hidden="true"></canvas>
+<header class="hero">
+  <a class="brand" href="#top" aria-label="vagdevi"><img class="logo tile" src="assets/logo.svg" alt="" width="76" height="76"><span aria-hidden="true">vagdevi</span></a>
+  <h1 class="verse long" lang="sa"><span class="sr-only" lang="en">vagdevi. </span><span class="l1">सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।</span><span class="l2">विद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥</span></h1>
+  <p class="gloss">Salutations, Sarasvatī, giver of boons: I begin to learn, may it always bear fruit.<cite>Sarasvatī prayer, traditional</cite></p>
+  <div class="hero-row">
+    <div class="pitch">
+      <p class="lead">Every free book, in your pocket.</p>
+      <p class="more">vāgdevī is a book reader for Android: every free book in reach, pages that turn like paper, and everything works offline.</p>
+      <div class="cta"><a class="btn primary" href="#install">Install vagdevi</a><a class="btn" href="#features">See what it does</a></div>
+    </div>
+    <figure class="video still" id="tour"><img src="assets/screenshots/discover.png" alt="vagdevi: A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline." loading="eager"></figure>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="why" class="block" aria-labelledby="why-h">
+    <div class="head"><h2 id="why-h">Made to stay out of your way</h2><p>What vagdevi is built around.</p></div>
+    <div class="ideas glass"><div class="idea"><span class="orb" aria-hidden="true"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 2.5 8.5 12 13.5l9.5-5Z"/><path d="m2.5 12.5 9.5 5 9.5-5M2.5 16.5l9.5 5 9.5-5"/></svg></span><h3>Every free book</h3><p>Find and download them from inside the app.</p></div><div class="idea"><span class="orb" aria-hidden="true"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17Z" fill="currentColor" stroke="none"/></svg></span><h3>Pages like paper</h3><p>They turn the way a real page does.</p></div><div class="idea"><span class="orb" aria-hidden="true"><svg class="" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 13.5H12l-1 8 8.5-11H12Z"/></svg></span><h3>Works offline</h3><p>Your books and everything else, without a connection.</p></div></div>
+  </section>
+  
+  <section id="install" class="block" aria-labelledby="install-h">
+    <div class="head"><h2 id="install-h">Install vagdevi</h2><p>One line with kosha, or by hand from the repository.</p></div>
+    <div class="chan" role="radiogroup" aria-label="How to install" data-repo="Theyashsawarkar/vagdevi">
+      <button class="ch glass" type="button" role="radio" aria-checked="true" data-cmd="kosha install vagdevi">
+        <span class="top"><span class="dot" aria-hidden="true"></span><span class="name">With kosha</span><span class="ver" data-ver="stable"></span></span>
+        <span class="what">Vayu's package manager: the newest release, its dependencies, and updates with <code>kosha update</code>.</span>
+        <span class="tag good">The easy way</span></button>
+      <button class="ch glass" type="button" role="radio" aria-checked="false" tabindex="-1" data-cmd="git clone https://github.com/Theyashsawarkar/vagdevi">
+        <span class="top"><span class="dot" aria-hidden="true"></span><span class="name">By hand</span><span class="ver">main</span></span>
+        <span class="what">Straight from the repository, without kosha. The guide has every step.</span>
+        <span class="tag wait">You keep it updated</span></button>
+    </div>
+    <pre class="snippet"><code id="install-cmd">kosha install vagdevi</code><button class="copy" type="button">Copy</button></pre>
+    <div class="checks">
+      
+      <div><h3>It does</h3><p class="row"><i class="ok" aria-hidden="true">✓</i><span>Installs the newest release of vagdevi</span></p><p class="row"><i class="ok" aria-hidden="true">✓</i><span>Brings what it depends on</span></p><p class="row"><i class="ok" aria-hidden="true">✓</i><span><code>kosha update</code> keeps it current; <code>kosha remove</code> takes it away</span></p></div>
+      <div><h3>If something fails</h3>
+        <p class="row"><i class="look" aria-hidden="true">!</i><span><code>kosha doctor</code> says what's wrong</span></p>
+        <p class="row"><i class="look" aria-hidden="true">!</i><span><a href="https://github.com/Theyashsawarkar/vagdevi/issues">Troubleshooting</a> lists known problems</span></p>
+        <p class="row"><i class="look" aria-hidden="true">!</i><span><a href="https://github.com/Theyashsawarkar/vagdevi/issues">Report a problem</a> on GitHub</span></p></div>
+    </div>
+  </section>
+  <section id="docs" class="block" aria-labelledby="docs-h">
+    <div class="head"><h2 id="docs-h">Read more</h2></div>
+    <nav class="bento n2" aria-labelledby="docs-h"><a class="bx glass b-guide" href="guide.html"><h3>The guide</h3><p>Everything in one page: install, use, configure.</p><span class="art lines" aria-hidden="true"><span>What it does</span><span>When something goes wrong</span><span>Building it</span><span>Credits and licence</span></span></a><a class="bx glass b-log" href="changelog.html"><h3>Changelog</h3><p>What changed and why, newest first.</p><span class="art logline"><time>Unreleased</time><span>Every corner is rounded: the website&#x27;s callouts.</span></span></a></nav>
+  </section>
+  <section id="family" class="block" aria-labelledby="family-h">
+    <div class="head"><h2 id="family-h">Part of Vayu</h2><p>vagdevi is one of <a href="https://vayu.theyashsawarkar.dev/">Vayu</a>'s tools, a keyboard-driven Arch Linux desktop. Each is its own project; these sit beside it.</p></div>
+    <div class="group glass"><div class="list three-col"><a class="tool" href="https://kosha.theyashsawarkar.dev/"><img src="https://kosha.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>kosha</b><span>package manager</span></div></a><a class="tool" href="https://nada.theyashsawarkar.dev/"><img src="https://nada.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>nada</b><span>music player</span></div></a><a class="tool" href="https://drishya.theyashsawarkar.dev/"><img src="https://drishya.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>drishya</b><span>video player</span></div></a><a class="tool" href="https://darshan.theyashsawarkar.dev/"><img src="https://darshan.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>darshan</b><span>document viewer</span></div></a><a class="tool" href="https://sangam.theyashsawarkar.dev/"><img src="https://sangam.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>sangam</b><span>pull requests in the terminal</span></div></a><a class="tool" href="https://narada.theyashsawarkar.dev/"><img src="https://narada.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>narada</b><span>mail and chat in the terminal</span></div></a><a class="tool" href="https://pattan.theyashsawarkar.dev/"><img src="https://pattan.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>pattan</b><span>ports and tunnels</span></div></a><a class="tool" href="https://nauka.theyashsawarkar.dev/"><img src="https://nauka.theyashsawarkar.dev/assets/logo.svg" alt="" width="40" height="40" loading="lazy"><div><b>nauka</b><span>Docker in the terminal</span></div></a></div></div>
+  </section>
+</main>
+
+<footer class="signoff">
+  <p class="sig">— Yash</p>
+  <p class="note">Thanks for looking. vagdevi is one of the tools I use every day in Vayu, and it's free and open source: use it on its own, or with the whole desktop.</p>
+  <div class="row">
+    <span class="small">© 2026 · <a href="https://theyashsawarkar.dev/">Yash Sawarkar</a> · part of <a href="https://vayu.theyashsawarkar.dev/">Vayu</a> · MIT licence</span>
+    <nav class="links" aria-label="Project">
+      <a class="fl gh" href="https://github.com/Theyashsawarkar/vagdevi" aria-label="GitHub"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><span class="lb" aria-hidden="true"><span class="t">GitHub</span></span></a>
+      <a class="fl rel" href="https://github.com/Theyashsawarkar/vagdevi/releases" aria-label="Releases"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1a1 1 0 0 1 .7.3l7.2 7.2a1 1 0 0 1 0 1.4l-8.1 8.1a1 1 0 0 1-1.4 0l-7.2-7.2a1 1 0 0 1-.3-.7Z"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg></span><span class="lb" aria-hidden="true"><span class="t">Releases</span></span></a>
+      <a class="fl bug" href="https://github.com/Theyashsawarkar/vagdevi/issues" aria-label="Report a problem"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6.5V5a4 4 0 0 1 8 0v1.5"/><rect x="6" y="6.5" width="12" height="13" rx="6"/><path d="M12 11v8.5M3 12h3M18 12h3M4 7l2.5 1.5M20 7l-2.5 1.5M4 18l2.5-1.5M20 18l-2.5-1.5"/></svg></span><span class="lb" aria-hidden="true"><span class="t">Report a problem</span></span></a>
+    </nav>
+  </div>
+</footer>
+<nav class="dock" aria-label="Sections">
+  <a class="home" href="index.html#top" aria-label="vagdevi, to the top"><img src="assets/logo.svg" alt="" width="34" height="34"></a>
+  <div class="tabs">
+    <a href="#tour"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5Z" fill="currentColor"/></svg><span class="lb">Tour</span></a>
+    <a href="#features"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.4 5 5.4.6-4 3.7 1.1 5.4L12 15.5l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6Z"/></svg><span class="lb">Features</span></a>
+    <a href="#install"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg><span class="lb">Install</span></a>
+    <a href="#docs"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5.5c3-1.3 6.2-1.3 9.5.8 3.3-2.1 6.5-2.1 9.5-.8v13c-3-1.3-6.2-1.3-9.5.8-3.3-2.1-6.5-2.1-9.5-.8Z"/><path d="M12 6.3v13"/></svg><span class="lb">Docs</span></a>
+    <a href="https://github.com/Theyashsawarkar/vagdevi"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span class="lb">GitHub</span></a>
+  </div>
+</nav>
 </body>
 </html>
