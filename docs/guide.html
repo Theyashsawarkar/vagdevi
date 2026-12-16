@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The guide · vagdevi</title>
+<meta name="description" content="A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="The guide · vagdevi">
+<meta property="og:description" content="A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.">
+<meta property="og:image" content="https://vagdevi.theyashsawarkar.dev/assets/tour/poster.webp">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/tiro-vayu.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* the page waits, hidden, for its fonts (home.js then adds "ready"); if that never comes, show it anyway */
+document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("ready")},2500)</script>
+<link rel="stylesheet" href="assets/home.css">
+<script src="assets/home.js" defer></script>
+</head>
+<body id="top">
+<canvas class="breeze" aria-hidden="true"></canvas>
+<header class="doc-head wrap">
+  <a class="brand" href="index.html" aria-label="vagdevi, home"><img class="logo tile" src="assets/logo.svg" alt="" width="56" height="56"><span aria-hidden="true">vagdevi</span></a>
+  <h1>The guide</h1>
+  <p class="sub">A book reader for your phone: every free book in reach, pages that turn like paper, and everything works offline.</p>
+</header>
+<main class="doc wrap">
+  <nav class="toc glass" aria-label="On this page"><p>On this page</p><a href="#install" class="l2">Install</a><a href="#what-it-does" class="l2">What it does</a><a href="#when-something-goes-wrong" class="l2">When something goes wrong</a><a href="#building-it" class="l2">Building it</a><a href="#credits-and-licence" class="l2">Credits and licence</a></nav>
+  <article class="prose"><blockquote><p><em>Vāgdevī</em> (वाग्देवी) is Saraswati as the goddess of the word: speech, learning and the book she carries.</p></blockquote>
+<h2 id="install"><a class="anchor" href="#install">#</a>Install</h2>
+<p><strong><a href="https://github.com/Theyashsawarkar/vagdevi/releases/latest/download/vagdevi.apk">Download the APK</a></strong> (Android 10 or newer, about 50 MB).</p>
+<p>Open the file on your phone. Android asks once to allow installing from your browser or files app; allow it, and install. New versions install over the old one and keep your books. <a href="https://github.com/Theyashsawarkar/vagdevi/releases">All releases</a>.</p>
+<p>There's no account and nothing to sign in to. Everything you keep stays on your phone.</p>
+<h2 id="what-it-does"><a class="anchor" href="#what-it-does">#</a>What it does</h2>
+<ul><li><strong>Reads</strong> PDF, EPUB, Markdown and pictures. Open a file with the <strong>+</strong> button, or from any other app.</li><li><strong>Finds free books</strong> from <a href="https://standardebooks.org">Standard Ebooks</a>, <a href="https://www.gutenberg.org">Project Gutenberg</a> and the <a href="https://archive.org">Internet Archive</a>, by genre and language. These libraries carry books out of copyright, so recent books aren't there; open your own with <strong>+</strong>.</li><li><strong>Turns pages like paper.</strong> Tap right for next, left for back, the middle for the controls, or swipe the page with your finger. The speed is yours to set.</li><li><strong>Five kinds of page:</strong> paper, sepia, night, true black for OLED screens, and e-ink.</li><li><strong>All kinds of PDFs:</strong> scans included. They open as printed, and <strong>Reading mode</strong> turns them into text and pictures you can resize. Scans with no text inside stay as printed pages.</li><li><strong>Contents at a glance:</strong> a full index of the book that opens where you are. When a PDF doesn't list its chapters, they're found by reading its pages.</li><li><strong>A resume mark:</strong> press and hold a line, tap <em>Resume here tomorrow</em>, and the book opens on that paragraph next time. It stays on the paragraph even if you change the text size.</li><li><strong>A dictionary built in:</strong> press and hold any word, offline, about 150,000 English words (WordNet).</li><li><strong>A library that sorts itself:</strong> books go on genre shelves using their library's subjects, with favorites on top. Long-press to select several, to favorite, move or delete them, with an Undo.</li><li><strong>Downloads that cope with bad networks:</strong> a tab of their own with progress, speed and retry; pause, resume or cancel any of them; they carry on after a dropped connection or a restart, and each book is checked to be complete.</li></ul>
+<h2 id="when-something-goes-wrong"><a class="anchor" href="#when-something-goes-wrong">#</a>When something goes wrong</h2>
+<p>Settings › <strong>Share debug logs</strong> sends the app's log, kept for a week on the phone, wherever you choose. Attach it to an <a href="https://github.com/Theyashsawarkar/vagdevi/issues">issue</a>.</p>
+<h2 id="building-it"><a class="anchor" href="#building-it">#</a>Building it</h2>
+<pre class="code" data-lang="sh"><code>pnpm install
+pnpm -C apps/server build
+pnpm -C apps/mobile test
+cd apps/mobile &amp;&amp; npx expo prebuild --platform android &amp;&amp; cd android &amp;&amp; ./gradlew assembleRelease</code></pre>
+<p><code>apps/mobile</code> is the app (Expo, React Native; the reader runs pdf.js in a WebView). <code>apps/server</code> builds the bundled dictionary, and holds a laptop server the app doesn't use yet: signing in and syncing come later.</p>
+<h2 id="credits-and-licence"><a class="anchor" href="#credits-and-licence">#</a>Credits and licence</h2>
+<p>Books belong to their libraries and authors: check the rights shown on each book, which vary by country. The dictionary is <a href="https://wordnet.princeton.edu">WordNet</a>. MIT licence.</p></article>
+</main>
+<footer class="signoff">
+  <p class="sig">— Yash</p>
+  <p class="note">Thanks for looking. vagdevi is one of the tools I use every day in Vayu, and it's free and open source: use it on its own, or with the whole desktop.</p>
+  <div class="row">
+    <span class="small">© 2026 · <a href="https://theyashsawarkar.dev/">Yash Sawarkar</a> · part of <a href="https://vayu.theyashsawarkar.dev/">Vayu</a> · MIT licence</span>
+    <nav class="links" aria-label="Project">
+      <a class="fl gh" href="https://github.com/Theyashsawarkar/vagdevi" aria-label="GitHub"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span><span class="lb" aria-hidden="true"><span class="t">GitHub</span></span></a>
+      <a class="fl rel" href="https://github.com/Theyashsawarkar/vagdevi/releases" aria-label="Releases"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1a1 1 0 0 1 .7.3l7.2 7.2a1 1 0 0 1 0 1.4l-8.1 8.1a1 1 0 0 1-1.4 0l-7.2-7.2a1 1 0 0 1-.3-.7Z"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg></span><span class="lb" aria-hidden="true"><span class="t">Releases</span></span></a>
+      <a class="fl bug" href="https://github.com/Theyashsawarkar/vagdevi/issues" aria-label="Report a problem"><span class="ic"><svg class="" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6.5V5a4 4 0 0 1 8 0v1.5"/><rect x="6" y="6.5" width="12" height="13" rx="6"/><path d="M12 11v8.5M3 12h3M18 12h3M4 7l2.5 1.5M20 7l-2.5 1.5M4 18l2.5-1.5M20 18l-2.5-1.5"/></svg></span><span class="lb" aria-hidden="true"><span class="t">Report a problem</span></span></a>
+    </nav>
+  </div>
+</footer>
+<nav class="dock" aria-label="Sections">
+  <a class="home" href="index.html#top" aria-label="vagdevi, to the top"><img src="assets/logo.svg" alt="" width="34" height="34"></a>
+  <div class="tabs">
+    <a href="index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="M10 9.5v5l4.5-2.5Z" fill="currentColor"/></svg><span class="lb">Home</span></a>
+    <a href="guide.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5.5c3-1.3 6.2-1.3 9.5.8 3.3-2.1 6.5-2.1 9.5-.8v13c-3-1.3-6.2-1.3-9.5.8-3.3-2.1-6.5-2.1-9.5-.8Z"/><path d="M12 6.3v13"/></svg><span class="lb">Guide</span></a>
+    <a href="changelog.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1a1 1 0 0 1 .7.3l7.2 7.2a1 1 0 0 1 0 1.4l-8.1 8.1a1 1 0 0 1-1.4 0l-7.2-7.2a1 1 0 0 1-.3-.7Z"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></svg><span class="lb">Changelog</span></a>
+    <a href="https://github.com/Theyashsawarkar/vagdevi"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span class="lb">GitHub</span></a>
+  </div>
+</nav>
+</body>
+</html>
