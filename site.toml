@@ -28,3 +28,38 @@ icon = "look"
 title = "Works offline"
 text = "Your books and everything else, without a connection."
 icon = "bolt"
+
+# the tour on the home page (made by ~/dotfiles/tour: make.sh vagdevi /home/yash/.cache/vayu-tours/wt-pub/vagdevi); times in seconds
+[tour]
+len = 60
+label = "A 60 second tour of vagdevi: every free book, find one, keep it, pages that turn like paper, a word's meaning"
+
+[[tour.chapters]]
+t = 0
+name = "vagdevi"
+keys = []
+
+[[tour.chapters]]
+t = 5.0
+name = "Every free book"
+keys = []
+
+[[tour.chapters]]
+t = 15.6
+name = "Find one, keep it"
+keys = []
+
+[[tour.chapters]]
+t = 36.3
+name = "Pages that turn like paper"
+keys = []
+
+[[tour.chapters]]
+t = 49.4
+name = "A word's meaning"
+keys = []
+
+[[tour.chapters]]
+t = 55.4
+name = "Install"
+keys = []
